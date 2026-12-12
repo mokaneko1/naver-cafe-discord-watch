@@ -9,7 +9,7 @@
     "mention_type": "everyone",
     "include_keywords": [],
     "exclude_keywords": [],
-    "embed_color": "#5EC6D8",
+    "embed_color": "#riko",
     "show_preview": true,
     "preview_length": 120
   },
@@ -18,7 +18,7 @@
     "avatar_url": ""
   },
   "chzzk": {
-    "channel_ids": [],
-    "mention_type": ""
+    "channel_ids": ["8fd39bb8de623317de90654718638b10"],
+    "mention_type": "@everyone"
   }
 }
